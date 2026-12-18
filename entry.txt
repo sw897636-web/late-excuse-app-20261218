@@ -1,7 +1,7 @@
-Running late? Alibi writes a ready-to-send excuse for work in seconds, tuned to your minutes, your commute, and how strict your boss is.
+Running late? Alibi writes a ready-to-send excuse for work in seconds, tuned to how strict your boss is.
 
-• Pick sheepish, professional, or bold; get three fresh options with believability scores
-• Never repeats one you've used, so every story stays new
-• One tap copies it straight into Slack, email, or text
+• Set your delay in minutes, your commute, and a tone: sheepish, professional, or bold
+• Get three fresh excuses with believability scores, never repeating one you've used
+• One tap copies the winner into Slack, email, or text
 
-Download Alibi and have the right message sent before anyone notices your empty chair.
+Download Alibi and send it before anyone notices your empty chair.
