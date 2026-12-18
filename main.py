@@ -1,13 +1,13 @@
 import os
 from pathlib import Path
 
-TEXT = """Late again? Alibi crafts a believable excuse for work in seconds, matched to exactly how late you are and how strict your boss is.
+TEXT = """Running late? Alibi writes a ready-to-send excuse for work in seconds, tuned to your minutes, your commute, and how strict your boss is.
 
-• Pick your delay in minutes, commute, and tone — sheepish, professional, or bold
-• Get three fresh excuses with a believability score, never repeating past ones
-• One tap copies a ready-to-send message for Slack, email, or text
+• Pick sheepish, professional, or bold; get three fresh options with believability scores
+• Never repeats one you've used, so every story stays new
+• One tap copies it straight into Slack, email, or text
 
-Download Alibi and walk in late with a story that holds up.
+Download Alibi and have the right message sent before anyone notices your empty chair.
 """
 
 assert 1 <= len(TEXT) <= 500
